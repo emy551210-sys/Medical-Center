@@ -1,0 +1,247 @@
+button
+{
+ background-color: cornflowerblue;
+ border: none;
+ border-radius: 10px;
+ padding: 10px;
+ color: #f2f2f2;
+ font-size: 15px;
+}
+
+#navbar a
+{
+text-decoration: none;
+margin: 20px;
+
+}
+#navbar
+{
+margin: 20px;
+
+}
+
+#nav-right 
+{
+    margin-top: 0px;
+ float: right;
+}
+#sec1 img
+{
+
+display: grid;
+place-items:center;
+width: 1500px;
+height: 700px;
+
+}
+#text
+{
+     position: absolute;
+    top: 40%;
+    left: 10%;
+   /* background-color: rgba(5, 38, 60,0.5);
+   opacity: 0.5; */
+}
+#text p{
+    width: 50%;
+    font-size: 18px;
+}
+#sec1
+{
+     position: relative;
+    margin-left: 0px;
+    margin-right: 0;
+}
+
+
+.cards {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+     margin: 40px auto;
+        flex-wrap: wrap;
+        gap: 25px;
+
+}
+
+.cards section {
+    width: 250px;
+    border: solid;
+    border-color:gainsboro;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+
+.cards img {
+    width: 100%;
+    height: 180px;
+    border-radius: 10px;
+    
+}
+.cards .part1 button
+{
+    margin-top: 70px;
+}
+
+
+
+
+
+   .feature {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 25px;
+
+    width: 80%;
+    margin: 40px auto;
+    padding: 10px;
+
+    border: 2px solid gainsboro;
+    border-radius: 10px;
+}
+
+.feature-text {
+    margin-top: 60px;
+    order: 1;
+    padding: 20px;
+    
+
+   
+}
+
+.feature img {
+    width: 520px;
+    height: 370px;
+    max-width: 100%;
+    border-radius: 10px;
+    order: 2;
+    /* margin: 0; */
+}
+.feature button
+{
+    margin-top: 50px;
+}
+
+
+
+
+
+
+
+.cards2 {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+     margin: 40px auto;
+        flex-wrap: wrap;
+        gap: 25px;
+       background-color: rgb(220, 238, 248);
+        height: 100%;
+        
+   
+}
+
+.cards2 section {
+    width: 250px;
+    border: solid;
+    border-color:gainsboro;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: white;
+}
+
+
+.cards2 img {
+    width: 100%;
+    height: 180px;
+    border-radius: 10px;
+    
+}
+.cards2 .part1 button
+{
+    margin-top: 70px;
+}
+
+
+
+
+
+/* Social section */
+.social {
+    height: 110px;
+    text-align: center;
+    padding-top: 40px;
+}
+
+.social h3 {
+    margin-bottom: 20px;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-icons a {
+    text-decoration: none;
+    font-size: 25px;
+}
+
+/* Links section */
+.footer-links {
+    background-color: #f2f2f2;
+
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+
+    padding: 45px 5%;
+    gap: 30px;
+}
+
+.footer-links h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.footer-links a {
+    display: block;
+    color: #555;
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* Bottom */
+/* .footer-bottom {
+    background-color: #f2f2f2;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 25px 5%;
+    font-size: 13px;
+    gap: 20px;
+} */
+
+
+.footer-bottom {
+    background-color: #f2f2f2;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 25px 5%;
+    font-size: 13px;
+    gap: 40px;
+}
